@@ -322,6 +322,6 @@ All attacks in this project were performed **only against my own virtual lab**, 
 - Fiber optic technician (splicing, OTDR and attenuation measurements)
 - Preparing for CCNA
 - GitHub: [github.com/Ahmednajari](https://github.com/Ahmednajari)
-- LinkedIn: `<your-link>`
+- LinkedIn: `<www.linkedin.com/in/ahmed-najari-472546234>`
 
 ⭐ If you find this project useful, feel free to star the repository.
